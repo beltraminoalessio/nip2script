@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/PowerShell-5.1%2B%20%2F%207%2B-161616?style=flat-square&logo=powershell&logoColor=c4c4c4&labelColor=0c0c0c" alt="PowerShell 5.1+ / 7+" />
   <img src="https://img.shields.io/badge/Dependencies-None-161616?style=flat-square&labelColor=0c0c0c" alt="Dependencies: None" />
   <a href="https://www.virustotal.com/gui/file/cff7a61fe4f2b4741715832b26d418a20da506de71b4d53e75f071ba02a4ed11"><img src="https://img.shields.io/badge/VirusTotal-0%20%2F%2062-2e7d32?style=flat-square&logo=virustotal&logoColor=c4c4c4&labelColor=0c0c0c" alt="VirusTotal: 0 / 62" /></a>
+  <a href="https://github.com/beltraminoalessio/nip2script/releases"><img src="https://img.shields.io/github/downloads/beltraminoalessio/nip2script/total?style=flat-square&color=161616&labelColor=0c0c0c&label=Downloads" alt="GitHub Downloads" /></a>
 </p>
 
 <p align="center">
