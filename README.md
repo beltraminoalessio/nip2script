@@ -62,6 +62,7 @@ Run the generated scripts as Administrator when applying or resetting NVIDIA set
 
 - When finished, every generated script prints the result and pauses when run interactively (pass `--no-pause` / `-NoPause` to skip).
 - If no NVIDIA GPU or active NVIDIA driver is detected, the script prints `[ERROR] No NVIDIA GPU or driver detected.` and exits with code `2` without changing anything.
+- Ready-made Platinum+ Optimizer profiles (Performance, Balanced, Quality) as `.nip`, `.ps1`, and `.cmd`: [platinum-nip](https://github.com/beltraminoalessio/platinum-nip).
 
 | Script | Optional Flags |
 | :--- | :--- |
